@@ -1,20 +1,20 @@
 {
-  "name": "jupyter_cache",
-  "package": "jupyter-cache",
-  "version": "1.0.0",
-  "title": "مكتبة jupyter_cache — مكتبة jupyter_cache للغة APL للغة APL",
-  "description": "مكتبة jupyter_cache للغة APL. كلمات عربية للغة APL تلف حزمة jupyter_cache.",
-  "entry": "jupyter_cache_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jupyter-cache"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jupyter_cache"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jupyter_cache"
+ "name": "jupyter_cache",
+ "package": "jupyter-cache",
+ "version": "1.0.0",
+ "title": "مكتبة jupyter_cache للغة APL",
+ "description": "مكتبة jupyter_cache للغة APL. كلمات عربية للغة APL تلف حزمة jupyter_cache.",
+ "entry": "jupyter_cache_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jupyter-cache"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jupyter_cache"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jupyter_cache"
 }
